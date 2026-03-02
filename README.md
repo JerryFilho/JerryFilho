@@ -48,15 +48,6 @@ No momento, estou focado em **Java e JavaScript**, desenvolvendo minha lógica d
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=JerryFilho&show_icons=true&theme=tokyonight" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=JerryFilho&layout=compact&langs_count=5&theme=tokyonight" height="150" />
-</p>
-
----
-
 ## 🌐 Conecte-se comigo
 
 <p align="center">
